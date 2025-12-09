@@ -14,9 +14,9 @@ const leadership = [
     affiliation: "University of Texas at Austin",
   },
   {
-    name: "Spyros Chatzivasileiadis",
+    name: "Pascal van Hentenryck",
     role: "Co-Chair",
-    affiliation: "Technical University of Denmark",
+    affiliation: "Georgia Institute of Technology",
   },
   {
     name: "Yue Meng",
@@ -24,9 +24,9 @@ const leadership = [
     affiliation: "Brookhaven National Laboratory",
   },
   {
-    name: "Pascal van Hentenryck",
+    name: "Spyros Chatzivasileiadis",
     role: "Co-Chair",
-    affiliation: "Georgia Institute of Technology",
+    affiliation: "Technical University of Denmark",
   },
   {
     name: "Samuel Chevalier",
@@ -164,19 +164,15 @@ export default function OrganizationPage() {
                     </li>
                     <li className="flex items-center gap-2">
                       <div className="h-1.5 w-1.5 rounded-full bg-secondary" />
-                      Early access to publications and datasets
+                      Collaboration in publications and proposals
                     </li>
                     <li className="flex items-center gap-2">
                       <div className="h-1.5 w-1.5 rounded-full bg-secondary" />
                       Networking with leading researchers worldwide
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <div className="h-1.5 w-1.5 rounded-full bg-secondary" />
-                      Voting rights on task force initiatives
-                    </li>
+                    </li> 
                   </ul>
                   <p className="text-sm text-primary-foreground/60 mt-6">
-                    IEEE PES membership is required for voting status. Contact us to learn more about joining.
+                    Contact us to learn more about joining.
                   </p>
                 </div>
               </CardContent>
